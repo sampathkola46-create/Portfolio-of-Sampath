@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sampath Kumar — Diploma student in Artificial Intelligence and Machine Learning, aspiring developer.">
+  <meta name="theme-color" content="#f28c28">
+  <title>Sampath Kumar | Portfolio</title>
+  <style>
+    :root {
+      --saffron: #f28c28;
+      --saffron-dark: #c96812;
+      --green: #16834a;
+      --ink: #20231f;
+      --muted: #626b63;
+      --paper: #fffaf2;
+      --white: #ffffff;
+      --line: #eadfce;
+      --soft-orange: #fff0dc;
+      --soft-green: #eaf5ed;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 90% 5%, rgba(242,140,40,.16), transparent 28rem),
+        linear-gradient(180deg, #fffaf2 0%, #fff 48%, #f7fbf7 100%);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1080px, 90%); margin: auto; }
+    .topline { height: 6px; background: linear-gradient(90deg, #f28c28 0 33.33%, #fff 33.33% 66.66%, #16834a 66.66%); }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(255,250,242,.92);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(234,223,206,.8);
+    }
+    nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 850; font-size: 1.08rem; letter-spacing: -.4px; }
+    .brand span { color: var(--saffron-dark); }
+    .navlinks { display: flex; flex-wrap: wrap; gap: 20px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--green); }
+    .hero { min-height: 76vh; display: grid; align-items: center; padding: 76px 0 66px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 42px; align-items: center; }
+    .pill { display: inline-flex; align-items: center; gap: 9px; border: 1px solid #f4d4ad; background: var(--soft-orange); color: #99500e; border-radius: 999px; padding: 7px 14px; font-size: .86rem; font-weight: 700; }
+    .dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; }
+    h1 { font-size: clamp(2.8rem, 8vw, 5.5rem); line-height: 1.03; letter-spacing: -3px; margin: 22px 0; }
+    h1 span { color: var(--saffron-dark); }
+    .lead { max-width: 660px; color: var(--muted); font-size: 1.12rem; }
+    .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .btn { display: inline-flex; justify-content: center; align-items: center; padding: 12px 19px; border-radius: 11px; background: var(--saffron); color: #241506; font-weight: 800; box-shadow: 0 8px 22px rgba(201,104,18,.16); transition: transform .2s, box-shadow .2s; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(201,104,18,.22); }
+    .btn.outline { background: var(--white); border: 1px solid var(--line); box-shadow: none; color: var(--ink); }
+    .profile-card { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 25px; box-shadow: 0 18px 50px rgba(69,48,20,.08); position: relative; overflow: hidden; }
+    .profile-card:before { content: ""; position: absolute; width: 150px; height: 150px; border-radius: 50%; background: var(--soft-orange); right: -45px; top: -55px; }
+    .avatar { position: relative; width: 112px; height: 112px; display: grid; place-items: center; border-radius: 28px; background: linear-gradient(145deg, #f28c28, #ffd49e); color: #5c3008; font-size: 2.2rem; font-weight: 900; margin-bottom: 20px; }
+    .profile-card h2 { font-size: 1.35rem; margin-bottom: 4px; }
+    .profile-card p { color: var(--muted); font-size: .95rem; }
+    .mini-line { height: 4px; width: 100%; border-radius: 9px; margin-top: 22px; background: linear-gradient(90deg, #f28c28 0 33.33%, #f1eee8 33.33% 66.66%, #16834a 66.66%); }
+    section { padding: 66px 0; }
+    .eyebrow { color: var(--green); font-size: .78rem; font-weight: 850; letter-spacing: 2px; text-transform: uppercase; }
+    h2.section-title { font-size: clamp(1.9rem, 5vw, 2.7rem); line-height: 1.2; margin: 8px 0 24px; letter-spacing: -1px; }
+    .about { max-width: 790px; color: var(--muted); font-size: 1.04rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(225px, 1fr)); gap: 17px; }
+    .card { background: rgba(255,255,255,.88); border: 1px solid var(--line); border-radius: 17px; padding: 23px; box-shadow: 0 8px 26px rgba(69,48,20,.035); }
+    .card h3 { margin-bottom: 8px; font-size: 1.1rem; }
+    .card p { color: var(--muted); }
+    .icon { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; background: var(--soft-orange); margin-bottom: 15px; font-size: 1.2rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip { border: 1px solid #d8e8dc; background: var(--soft-green); color: #24633e; border-radius: 999px; padding: 8px 14px; font-size: .93rem; font-weight: 650; }
+    .status { margin-top: 13px; color: var(--saffron-dark) !important; font-size: .88rem; font-weight: 700; }
+    .edu { border-left: 4px solid var(--saffron); }
+    .contact-box { border-radius: 23px; padding: 38px 24px; text-align: center; background: linear-gradient(130deg, #fff0dc, #fff 55%, #eaf5ed); border: 1px solid var(--line); }
+    .contact-box .about { margin: 0 auto; }
+    .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 23px; }
+    .contact-link { border: 1px solid var(--line); background: white; border-radius: 10px; padding: 10px 14px; font-weight: 700; font-size: .92rem; }
+    .contact-link:hover { border-color: var(--green); color: var(--green); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; text-align: center; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 720px) {
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+      .navlinks { gap: 13px; font-size: .85rem; }
+      .hero { min-height: auto; padding: 65px 0 45px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .profile-card { max-width: 390px; }
+      h1 { letter-spacing: -2px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">SAMPATH<span>.</span></a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div>
+          <span class="pill"><span class="dot"></span> AIML Diploma Student · Aspiring Developer</span>
+          <h1>Hello, I'm<br><span>Sampath Kumar.</span></h1>
+          <p class="lead">I'm a Diploma student in Artificial Intelligence and Machine Learning, interested in programming, web development and building useful technology. I'm learning step by step and turning ideas into projects.</p>
+          <div class="buttons">
+            <a class="btn" href="#projects">Explore my work ↓</a>
+            <a class="btn outline" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <aside class="profile-card">
+          <div class="avatar" aria-label="Initials SK">SK</div>
+          <h2>Sampath Kumar</h2>
+          <p>Student · AIML · Aspiring Software Developer</p>
+          <div class="mini-line"></div>
+          <p style="margin-top:16px">Curious mind. Consistent learning. Building for the future.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about">
+      <p class="eyebrow">Introduction</p>
+      <h2 class="section-title">About Me</h2>
+      <p class="about">I am pursuing a Diploma in Artificial Intelligence and Machine Learning at RVIT, Chebrolu. I enjoy learning how software works and exploring ways technology can solve real problems. My focus is on strengthening my programming fundamentals, improving my web development skills and creating practical projects.</p>
+    </section>
+
+    <section id="skills">
+      <p class="eyebrow">My toolkit</p>
+      <h2 class="section-title">Skills & Interests</h2>
+      <div class="chips">
+        <span class="chip">C Programming</span>
+        <span class="chip">Python</span>
+        <span class="chip">HTML</span>
+        <span class="chip">Java — Learning</span>
+        <span class="chip">Artificial Intelligence</span>
+        <span class="chip">Machine Learning</span>
+        <span class="chip">Problem Solving</span>
+        <span class="chip">Web Development</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="section-title">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="icon">🌐</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive personal website to introduce myself, share my skills and showcase my learning journey. Built with HTML and CSS.</p>
+          <p class="status">Current project · In progress</p>
+        </article>
+        <article class="card">
+          <div class="icon">🐍</div>
+          <h3>Python Projects</h3>
+          <p>This section is ready for a Python project you have completed. Add its name, what it does and what you learned.</p>
+          <p class="status">Add your completed project</p>
+        </article>
+        <article class="card">
+          <div class="icon">🤖</div>
+          <h3>AIML Project</h3>
+          <p>A space to showcase an Artificial Intelligence or Machine Learning project after you have built and tested it.</p>
+          <p class="status">Coming soon</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="education">
+      <p class="eyebrow">Learning journey</p>
+      <h2 class="section-title">Education</h2>
+      <article class="card edu">
+        <h3>Diploma in Artificial Intelligence and Machine Learning</h3>
+        <p>RVIT, Chebrolu</p>
+        <p>Currently pursuing · Andhra Pradesh, India</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <div class="contact-box">
+        <p class="eyebrow">Connect with me</p>
+        <h2 class="section-title">Let's connect.</h2>
+        <p class="about">I'm interested in learning, collaborating and connecting with people in technology. Feel free to reach out.</p>
+        <div class="contact-links">
+          <a class="contact-link" href="mailto:Sampathkola46@gmail.com">✉ Email</a>
+          <a class="contact-link" href="https://github.com/sampathkola46-create" target="_blank" rel="noopener noreferrer">⌘ GitHub</a>
+          <a class="contact-link" href="https://www.linkedin.com/in/sampath-kumar-95b699422/" target="_blank" rel="noopener noreferrer">in LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Sampath Kumar · Designed with a saffron, white and green theme.</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
