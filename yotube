@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>Sky Lord & The Destroyer | YouTube Channels</title>
+<style>
+:root{--bg:#090909;--panel:#171717;--red:#ff2638;--text:#f7f7f7;--muted:#b9b9b9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 50% 0%,#351014 0,#111 38%,var(--bg) 75%);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+header{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ffffff18}
+.brand{font-weight:900;letter-spacing:1px}.brand span{color:var(--red)}
+nav a{color:#eee;text-decoration:none;margin-left:20px;font-size:.95rem}
+.hero{text-align:center;padding:78px 20px 55px;max-width:900px;margin:auto}
+.eyebrow{color:#ff6571;font-weight:800;letter-spacing:3px;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.4rem,8vw,5rem);line-height:1.05;margin:16px 0}
+h1 span{color:var(--red)}
+.hero p{color:var(--muted);max-width:620px;margin:20px auto 28px}
+.btn{display:inline-block;background:var(--red);color:white;text-decoration:none;padding:13px 23px;border-radius:999px;font-weight:800;box-shadow:0 8px 24px #ff263833;transition:.2s}
+.btn:hover{transform:translateY(-3px);background:#e51b2c}
+section{padding:35px 7% 65px;max-width:1150px;margin:auto}
+.section-title{text-align:center;font-size:2rem;margin:0 0 8px}
+.section-sub{text-align:center;color:var(--muted);margin:0 0 30px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:linear-gradient(145deg,#202020,#121212);border:1px solid #ffffff18;border-radius:22px;padding:28px;box-shadow:0 18px 50px #0007;display:flex;flex-direction:column;align-items:flex-start}
+.icon{width:66px;height:66px;border-radius:19px;background:#ff26381c;border:1px solid #ff263855;display:grid;place-items:center;font-size:30px;margin-bottom:17px}
+.card h3{font-size:1.6rem;margin:0 0 8px}
+.card p{color:var(--muted);margin:0 0 22px;flex:1}
+.handle{font-size:.9rem;color:#ff8790;margin-bottom:18px}
+.card .btn{width:100%;text-align:center}
+.note{color:#999;text-align:center;font-size:.88rem;margin-top:24px}
+footer{text-align:center;padding:25px 15px;border-top:1px solid #ffffff18;color:#999;font-size:.9rem}
+@media(max-width:700px){header{padding:18px 5%}nav a{margin-left:10px;font-size:.82rem}.hero{padding-top:60px}.cards{grid-template-columns:1fr}section{padding-left:5%;padding-right:5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">CHANNEL<span>HUB</span></div>
+  <nav><a href="#channels">Channels</a><a href="#about">About</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div class="eyebrow">Two channels · More content</div>
+    <h1>Find your next<br><span>favourite video.</span></h1>
+    <p>Welcome! Explore both YouTube channels below. Pick a channel, watch the videos, and subscribe if you enjoy the content.</p>
+    <a class="btn" href="#channels">Explore channels ↓</a>
+  </div>
+  <section id="channels">
+    <h2 class="section-title">Choose a channel</h2>
+    <p class="section-sub">Tap a button to open the channel on YouTube.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="icon">⚔️</div>
+        <h3>Sky Lord Mech</h3>
+        <div class="handle">@skylordmech</div>
+        <p>Visit the Sky Lord Mech channel for gaming content and videos.</p>
+        <a class="btn" href="https://youtube.com/@skylordmech" target="_blank" rel="noopener noreferrer">▶ Visit & Subscribe</a>
+      </article>
+      <article class="card">
+        <div class="icon">🔥</div>
+        <h3>The Destroyer 46</h3>
+        <div class="handle">@thedestroyer46</div>
+        <p>Check out The Destroyer 46 and explore its latest uploads.</p>
+        <a class="btn" href="https://youtube.com/@thedestroyer46" target="_blank" rel="noopener noreferrer">▶ Visit & Subscribe</a>
+      </article>
+    </div>
+    <p class="note">Subscribing is optional. Thanks for supporting the channels!</p>
+  </section>
+  <section id="about">
+    <h2 class="section-title">Thanks for visiting ❤️</h2>
+    <p class="section-sub">Share this page with friends so they can discover both channels in one place.</p>
+  </section>
+</main>
+<footer>© <span id="year"></span> Channel Hub · Made for YouTube channel promotion</footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
